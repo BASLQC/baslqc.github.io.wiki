@@ -1,0 +1,1 @@
+The pages for the BASLQC Blog are constructed over time in this wiki, before being finalized and uploaded to the blog. This is because I just like the ability to edit a wikipage over time, while blog posts are not meant to be changed in content after submission (though there can be EDIT tags).
