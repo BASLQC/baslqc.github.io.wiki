@@ -9,6 +9,16 @@ It's a luxurious 14" workstation, with some models holding an insane display res
   * When it's finished installing, log in, right-click the Desktop and click Properties, then Settings. You can increase the screen resolution to 1400x1050, since Windows XP comes with a driver for the S3 SavageIX8. 
 * You might also want to add another 256MB stick of RAM, the maximum is 512MB.
 
+## Windows Drivers
+
+This computer is well supported out-of-the-box by Linux and Windows, but a few extra drivers are recommended.
+
+* [System Utilities File Matrix](http://support.lenovo.com/us/en/documents/ht036092?tabName=Solutions) - The comprehensive list of recommended drivers.
+  * [Power Management Driver](http://support.lenovo.com/us/en/docs/DS000834)
+  * [TrackPoint Driver](http://support.lenovo.com/us/en/downloads/ds013689) - [Windows 98](http://support.lenovo.com/us/en/docs/DS001086)
+  * [Hotkey Drivers](https://support.lenovo.com/us/en/downloads/migr-38953)
+  * [PC Card Drivers (DOS)](http://support.lenovo.com/us/en/downloads/ds013565) - Specifically meant for the X-Series, which use PCMCIA CD Drives.
+
 ## Sources
 
 * [ThinkWiki - ThinkPad T22](http://www.thinkwiki.org/wiki/Category:T22)
